@@ -11,6 +11,8 @@ public class Addition
         Console.WriteLine("Enter the value of y:");
         int y = int.Parse(Console.ReadLine());
         Console.WriteLine("Sum: " + (x + y));
+        Console.WriteLine("Press any key to exit...");
+        Console.ReadKey();
     }
 
 }
