@@ -41,7 +41,7 @@ while (true)
         System.Console.WriteLine("Please  numberical value only.");
 
     }
-    else if(hraPercentage<0 && hraPercentage > 100)
+    else if(hraPercentage<0 || hraPercentage > 100)
     {
         Console.WriteLine("HRA percentage should be between 0 and 100.");
     }
@@ -96,10 +96,10 @@ Console.Write("Basic: ", basic);
 double hra = basic * (hraPercentage / 100);
 Console.Write("HRA", hra);
 
-Console.Write("Special allowance: ", specialAllowance);
-Console.Write("Gross monthly: ", (basic + hra));
-Console.Write("Profession tax: ", professionalTax);
-Console.Write("Net Monthly:", (basic + hra) - professionalTax);
-Console.Write("Annual net:", 12 * ((basic + hra) - professionalTax));
+Console.Write($"Special allowance:{specialAllowance}");
+Console.Write($"Gross monthly: {(basic + hra)}");
+Console.Write($"Profession tax: {professionalTax}");
+Console.Write($"Net Monthly: {((basic + hra) - professionalTax)}");
+Console.Write($"Annual net: {12 * ((basic + hra) - professionalTax)}");
 
 
