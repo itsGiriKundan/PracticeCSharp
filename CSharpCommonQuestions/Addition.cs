@@ -18,6 +18,8 @@ public class Addition
         Console.WriteLine("Sum: " + (x + y + z));
 
 
+        Console.WriteLine("Press any key to exit...");
+        Console.ReadKey();
     }
 
 }
