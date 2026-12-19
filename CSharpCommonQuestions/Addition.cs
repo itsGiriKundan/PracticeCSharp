@@ -10,7 +10,7 @@ namespace Calculator
             Console.WriteLine("Enter the value of x");
             int x = int.Parse(Console.ReadLine()!);
 
-        Console.WriteLine("Enter the value of only only y:");
+        Console.WriteLine("Enter the value of only y:");
         int y = int.Parse(Console.ReadLine()!);
 
         
