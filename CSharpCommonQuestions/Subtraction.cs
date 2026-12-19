@@ -6,7 +6,9 @@ namespace Calculator
     {
         public double Calculate(double a, double b)
         {
+            Console.WriteLine("Subtraction: " + (a - b));
             return a - b;
+
         }
     }
 }
